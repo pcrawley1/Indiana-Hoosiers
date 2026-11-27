@@ -5,10 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Indiana 90, Kentucky 76 — Highlights</title>
 <style>
-  :root { --crimson:#990000; --cream:#EEEDEB; }
+  :root { --crimson:#990000; --cream:#EEEDEB; --banner-w:min(15vw,140px); }
   * { box-sizing:border-box; }
-  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--cream); color:#1a1a1a; }
-  header { background:var(--crimson); color:#fff; padding:28px 20px; text-align:center; }
+  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; color:#1a1a1a;
+         background:radial-gradient(ellipse at top,#3a3a3a 0%,#1c1c1c 55%,#111 100%) fixed; min-height:100vh; }
+  .rafters { position:fixed; inset:0 0 auto 0; z-index:-1; display:flex; justify-content:center; gap:2.5vw; padding-top:0; pointer-events:none; }
+  .rafters img { width:var(--banner-w); height:auto; filter:drop-shadow(0 8px 12px rgba(0,0,0,.6)); }
+  header { color:#fff; padding:calc(var(--banner-w) * 2.2 + 24px) 20px 20px; text-align:center; text-shadow:0 2px 8px rgba(0,0,0,.8); }
   header h1 { margin:0; font-size:clamp(1.6rem,6vw,2.6rem); letter-spacing:.5px; }
   header p { margin:6px 0 0; opacity:.9; }
   main { max-width:900px; margin:0 auto; padding:20px; }
@@ -18,11 +21,19 @@
   .card { background:#fff; border-radius:10px; padding:18px 22px; box-shadow:0 2px 8px rgba(0,0,0,.08); }
   .card h2 { margin-top:0; color:var(--crimson); }
   ul { padding-left:20px; line-height:1.6; }
-  footer { text-align:center; font-size:.85rem; color:#555; padding:24px 20px; }
-  footer a { color:var(--crimson); }
+  footer { text-align:center; font-size:.85rem; color:#bbb; padding:24px 20px; }
+  footer a { color:#ff8080; }
+  .watch { color:#ff8080 !important; }
 </style>
 </head>
 <body>
+<div class="rafters" aria-label="Indiana's five NCAA national championship banners">
+  <img src="images/banner-1940.svg" alt="1940 National Champions">
+  <img src="images/banner-1953.svg" alt="1953 National Champions">
+  <img src="images/banner-1976.svg" alt="1976 National Champions">
+  <img src="images/banner-1981.svg" alt="1981 National Champions">
+  <img src="images/banner-1987.svg" alt="1987 National Champions">
+</div>
 <header>
   <h1>Indiana 90 &nbsp;·&nbsp; Kentucky 76</h1>
   <p>Friday, November 20, 2026 · Lucas Oil Stadium, Indianapolis</p>
