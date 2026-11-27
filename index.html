@@ -32,6 +32,14 @@
   .card h2 { margin-top:0; color:var(--crimson); }
   .bison { width:100%; height:auto; border-radius:10px; box-shadow:0 6px 18px rgba(0,0,0,.25); }
   ul { padding-left:20px; line-height:1.6; }
+  .fans { margin-top:32px; }
+  .fans h2 { color:var(--crimson); text-align:center; margin:0 0 16px; }
+  .fan-cols { display:grid; grid-template-columns:1fr 1fr; gap:24px; align-items:start; }
+  .fan-col h3 { margin:0 0 6px; padding:8px 12px; border-radius:8px; color:#fff; font-size:1rem; text-align:center; }
+  .fan-col.uk h3 { background:#0033a0; }
+  .fan-col.iu h3 { background:var(--crimson); }
+  .fan-col .twitter-tweet { margin:10px auto !important; }
+  .fans-note { text-align:center; font-size:.8rem; color:#666; margin-top:14px; }
   footer { background:var(--crimson); color:var(--cream); text-align:center; font-size:.85rem; padding:22px 20px; }
   footer a { color:#fff; }
   @media (max-width:640px) {
@@ -43,6 +51,7 @@
     header p { padding:0 14px; }
     header p.also { margin:12px 14px 0; font-size:.88rem; border-radius:14px; }
     .notes { grid-template-columns:1fr; }
+    .fan-cols { grid-template-columns:1fr; }
     .bison { width:100%; max-width:360px; margin:0 auto; display:block; order:-1; }
   }
 </style>
@@ -84,6 +93,25 @@
     </div>
     <img class="bison" src="images/bison-poster.jpg?v=1" alt="'We're BACK!! Hoo-Hoo-Hoo-Hoosiers!!' poster with the Indiana bison mascot">
   </div>
+  <section class="fans">
+    <h2>What Fans Are Saying</h2>
+    <div class="fan-cols">
+      <div class="fan-col uk">
+        <h3>Big Blue Nation&hellip; not taking it well</h3>
+      <blockquote class="twitter-tweet" data-dnt="true" data-conversation="none"><a href="https://twitter.com/KySportsRadio/status/2123973301156430120">View @KySportsRadio's post on X</a></blockquote>
+      <blockquote class="twitter-tweet" data-dnt="true" data-conversation="none"><a href="https://twitter.com/BigBlueBud/status/2123972075824320525">View @BigBlueBud's post on X</a></blockquote>
+      <blockquote class="twitter-tweet" data-dnt="true" data-conversation="none"><a href="https://twitter.com/KentuckyEd78486/status/2123971955648758269">View @KentuckyEd78486's post on X</a></blockquote>
+      <blockquote class="twitter-tweet" data-dnt="true" data-conversation="none"><a href="https://twitter.com/WildcatUKx/status/2123979779481166028">View @WildcatUKx's post on X</a></blockquote>
+      <blockquote class="twitter-tweet" data-dnt="true" data-conversation="none"><a href="https://twitter.com/RichieBucketsUK/status/2124241938421358838">View @RichieBucketsUK's post on X</a></blockquote>
+      <blockquote class="twitter-tweet" data-dnt="true" data-conversation="none"><a href="https://twitter.com/DrewFranklinKSR/status/2123992653167763924">View @DrewFranklinKSR's post on X</a></blockquote>
+      </div>
+      <div class="fan-col iu">
+        <h3>Hoosier Nation</h3>
+      <blockquote class="twitter-tweet" data-dnt="true" data-conversation="none"><a href="https://twitter.com/CBSSportsCBB/status/2123981621539807502">View @CBSSportsCBB's post on X</a></blockquote>
+      </div>
+    </div>
+    <p class="fans-note">Posts shown as embedded from X; like counts are live from X.</p>
+  </section>
 </main>
 <footer>
   Highlights video © Big Ten Network / Big Ten Men's Basketball, embedded from YouTube.<br>
@@ -91,5 +119,6 @@
   <a href="https://www.si.com/college/indiana/basketball/instant-observations-from-indiana-s-90-76-win-over-kentucky">SI</a> ·
   <a href="https://www.crimsonquarry.com/indiana-hoosiers-mens-basketball/32578/kentucky-win-news-stats-analysis">Crimson Quarry</a>
 </footer>
+<script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 </body>
 </html>
