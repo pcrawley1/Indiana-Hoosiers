@@ -18,6 +18,8 @@
                       mask-image:linear-gradient(to right, transparent 0, #000 12%, #000 88%, transparent 100%); }
   header::after { content:""; position:absolute; inset:0; background:linear-gradient(to bottom, transparent 55%, rgba(153,0,0,.85) 85%, #990000 100%); }
   header h1, header p { position:relative; z-index:1; }
+  header p.also { margin-top:10px; font-size:.95rem; font-weight:600; display:inline-block; align-self:center;
+                  background:rgba(0,0,0,.35); border:1px solid rgba(255,255,255,.35); border-radius:999px; padding:6px 14px; }
   header h1 { margin:0; font-size:clamp(1.6rem,6vw,2.6rem); letter-spacing:.5px; }
   header p { margin:6px 0 0; opacity:.9; }
   .stripes { height:14px; background:repeating-linear-gradient(90deg,var(--crimson) 0 14px,#fff 14px 28px); }
@@ -33,6 +35,13 @@
   footer { background:var(--crimson); color:var(--cream); text-align:center; font-size:.85rem; padding:22px 20px; }
   footer a { color:#fff; }
   @media (max-width:640px) {
+    header { height:auto; padding:0 0 22px; justify-content:flex-start; }
+    .hero-img { position:static; transform:none; width:100%; height:auto; display:block;
+                -webkit-mask-image:linear-gradient(to bottom, #000 80%, transparent 100%); mask-image:linear-gradient(to bottom, #000 80%, transparent 100%); }
+    header::after { display:none; }
+    header h1 { margin-top:-6px; padding:0 14px; }
+    header p { padding:0 14px; }
+    header p.also { margin:12px 14px 0; font-size:.88rem; border-radius:14px; }
     .notes { grid-template-columns:1fr; }
     .bison { width:180px; margin:0 auto; display:block; order:-1; }
   }
@@ -50,6 +59,7 @@
   <img class="hero-img" src="images/hero.jpg?v=1" alt="Edited photo of an Indiana player holding two opposing coaches like children">
   <h1>Indiana 90 &nbsp;·&nbsp; Kentucky 76</h1>
   <p>Friday, November 20, 2026 · Lucas Oil Stadium, Indianapolis</p>
+  <p class="also">Earlier that same week, Indiana beat John Calipari and No. 20 Arkansas 81–76 &middot; Tuesday, Nov. 17 &middot; Madison Square Garden</p>
 </header>
 <div class="stripes"></div>
 <main>
