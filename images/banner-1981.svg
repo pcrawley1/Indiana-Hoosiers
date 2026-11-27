@@ -1,18 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 440" role="img" aria-label="Indiana NCAA National Champions 1981 banner">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 400" role="img" aria-label="Indiana University NCAA Basketball Champions 1981 banner">
   <defs>
     <linearGradient id="cloth" x1="0" x2="1">
-      <stop offset="0" stop-color="#7a0000"/><stop offset=".5" stop-color="#a50000"/><stop offset="1" stop-color="#7a0000"/>
+      <stop offset="0" stop-color="#b3131d"/><stop offset=".18" stop-color="#cc2330"/><stop offset=".4" stop-color="#bd1825"/>
+      <stop offset=".62" stop-color="#cf2532"/><stop offset=".85" stop-color="#b8161f"/><stop offset="1" stop-color="#a8111a"/>
     </linearGradient>
   </defs>
-  <rect x="0" y="0" width="200" height="10" rx="4" fill="#c9c9c9"/>
-  <path d="M8 10 H192 V380 L100 432 L8 380 Z" fill="url(#cloth)"/>
-  <path d="M20 22 H180 V372 L100 417 L20 372 Z" fill="none" stroke="#fff" stroke-width="3"/>
-  <g fill="#fff" font-family="Georgia, 'Times New Roman', serif" text-anchor="middle">
-    <text x="100" y="92" font-size="40" font-weight="700" letter-spacing="2">IU</text>
-    <line x1="55" y1="112" x2="145" y2="112" stroke="#fff" stroke-width="2"/>
-    <text x="100" y="160" font-size="20" letter-spacing="3">NCAA</text>
-    <text x="100" y="192" font-size="17" letter-spacing="2">NATIONAL</text>
-    <text x="100" y="220" font-size="17" letter-spacing="2">CHAMPIONS</text>
-    <text x="100" y="310" font-size="54" font-weight="700">1981</text>
+  <rect x="2" y="0" width="196" height="398" fill="url(#cloth)"/>
+  <rect x="2" y="0" width="196" height="8" fill="#000" opacity=".12"/>
+  <g fill="#fbf6ee" font-family="'Arial Narrow','Helvetica Neue',Arial,sans-serif" font-weight="700" text-anchor="middle">
+    <text x="100" y="72" font-size="28" textLength="124" lengthAdjust="spacingAndGlyphs">INDIANA</text>
+    <text x="100" y="106" font-size="28" textLength="148" lengthAdjust="spacingAndGlyphs">UNIVERSITY</text>
+    <text x="100" y="172" font-size="54" textLength="150" lengthAdjust="spacingAndGlyphs">NCAA</text>
+    <text x="100" y="228" font-size="28" textLength="154" lengthAdjust="spacingAndGlyphs">BASKETBALL</text>
+    <text x="100" y="262" font-size="28" textLength="150" lengthAdjust="spacingAndGlyphs">CHAMPIONS</text>
+    <text x="100" y="318" font-size="30" font-weight="400" textLength="64" lengthAdjust="spacingAndGlyphs">1981</text>
   </g>
 </svg>
