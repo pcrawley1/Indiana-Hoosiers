@@ -7,23 +7,28 @@
 <style>
   :root { --crimson:#990000; --cream:#EEEDEB; --banner-w:min(15vw,140px); }
   * { box-sizing:border-box; }
-  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; color:#1a1a1a;
-         background:radial-gradient(ellipse at top,#3a3a3a 0%,#1c1c1c 55%,#111 100%) fixed; min-height:100vh; }
-  .rafters { position:fixed; inset:0 0 auto 0; z-index:-1; display:flex; justify-content:center; gap:2.5vw; padding-top:0; pointer-events:none; }
-  .rafters img { width:var(--banner-w); height:auto; filter:drop-shadow(0 8px 12px rgba(0,0,0,.6)); }
-  header { color:#fff; padding:calc(var(--banner-w) * 2.2 + 24px) 20px 20px; text-align:center; text-shadow:0 2px 8px rgba(0,0,0,.8); }
+  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--cream); color:#1a1a1a; }
+  .rafters { display:flex; justify-content:center; gap:2.5vw; padding:0 10px 24px; }
+  .rafters img { width:var(--banner-w); height:auto; filter:drop-shadow(0 6px 8px rgba(0,0,0,.25)); }
+  header { background:var(--crimson); color:#fff; padding:26px 20px; text-align:center; }
   header h1 { margin:0; font-size:clamp(1.6rem,6vw,2.6rem); letter-spacing:.5px; }
   header p { margin:6px 0 0; opacity:.9; }
-  main { max-width:900px; margin:0 auto; padding:20px; }
+  .stripes { height:14px; background:repeating-linear-gradient(90deg,var(--crimson) 0 14px,#fff 14px 28px); }
+  main { max-width:900px; margin:0 auto; padding:24px 20px; }
   .video { position:relative; padding-top:56.25%; border-radius:10px; overflow:hidden; box-shadow:0 6px 20px rgba(0,0,0,.2); background:#000; }
   .video iframe { position:absolute; inset:0; width:100%; height:100%; border:0; }
   .watch { display:block; text-align:center; margin:14px 0 24px; color:var(--crimson); font-weight:600; }
-  .card { background:#fff; border-radius:10px; padding:18px 22px; box-shadow:0 2px 8px rgba(0,0,0,.08); }
+  .notes { display:grid; grid-template-columns:1fr 220px; gap:20px; align-items:center; }
+  .card { background:#fff; border-radius:10px; padding:18px 22px; box-shadow:0 2px 8px rgba(0,0,0,.08); border-top:5px solid var(--crimson); }
   .card h2 { margin-top:0; color:var(--crimson); }
+  .bison { width:100%; height:auto; }
   ul { padding-left:20px; line-height:1.6; }
-  footer { text-align:center; font-size:.85rem; color:#bbb; padding:24px 20px; }
-  footer a { color:#ff8080; }
-  .watch { color:#ff8080 !important; }
+  footer { background:var(--crimson); color:var(--cream); text-align:center; font-size:.85rem; padding:22px 20px; }
+  footer a { color:#fff; }
+  @media (max-width:640px) {
+    .notes { grid-template-columns:1fr; }
+    .bison { width:180px; margin:0 auto; display:block; order:-1; }
+  }
 </style>
 </head>
 <body>
@@ -38,6 +43,7 @@
   <h1>Indiana 90 &nbsp;·&nbsp; Kentucky 76</h1>
   <p>Friday, November 20, 2026 · Lucas Oil Stadium, Indianapolis</p>
 </header>
+<div class="stripes"></div>
 <main>
   <div class="video">
     <iframe src="https://www.youtube.com/embed/9fMzop6eBBU"
@@ -47,15 +53,18 @@
   </div>
   <a class="watch" href="https://www.youtube.com/watch?v=9fMzop6eBBU">▶ Watch on YouTube</a>
 
-  <div class="card">
-    <h2>Game Notes</h2>
-    <ul>
-      <li>Bryce Lindsay scored a season-high 20 points; Aiden Sherrell added 16.</li>
-      <li>Indiana hit 12 threes and went 28-of-31 from the free-throw line.</li>
-      <li>IU's bench outscored Kentucky's 33–4.</li>
-      <li>Indiana led nearly wire-to-wire and pulled away late with a 10–0 run.</li>
-      <li>Kentucky's Milan Momcilovic led all scorers with 28.</li>
-    </ul>
+  <div class="notes">
+    <div class="card">
+      <h2>Game Notes</h2>
+      <ul>
+        <li>Bryce Lindsay scored a season-high 20 points; Aiden Sherrell added 16.</li>
+        <li>Indiana hit 12 threes and went 28-of-31 from the free-throw line.</li>
+        <li>IU's bench outscored Kentucky's 33–4.</li>
+        <li>Indiana led nearly wire-to-wire and pulled away late with a 10–0 run.</li>
+        <li>Kentucky's Milan Momcilovic led all scorers with 28.</li>
+      </ul>
+    </div>
+    <img class="bison" src="images/bison.svg" alt="Cartoon bison in an Indiana jersey dribbling a basketball">
   </div>
 </main>
 <footer>
